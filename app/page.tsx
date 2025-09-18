@@ -22,7 +22,7 @@ const formItem = {
   animate: { opacity: 1, y: 0, transition: { duration: 0.45, ease: EASE } },
 };
 
-export function buildIgUrl(username?: string) {
+function buildIgUrl(username?: string) {
   // Normalize to avoid accidental trailing slashes
   const u = String(username || "").replace(/\/+$/, "");
   return `https://www.instagram.com/${u}/`;
