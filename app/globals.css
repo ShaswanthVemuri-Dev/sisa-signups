@@ -1,0 +1,9 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* You can add any global CSS overrides here */
+html, body {
+  height: 100%;
+}
